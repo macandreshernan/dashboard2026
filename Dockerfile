@@ -7,4 +7,4 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . .
 
-CMD [ "streamlit", "run","ejercicio12.py" ]
+CMD [ "streamlit", "run","app.py" ]
